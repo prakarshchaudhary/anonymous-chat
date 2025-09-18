@@ -1,0 +1,1 @@
+“I don’t have a name, I don’t have an account. I just enter a room, chat, and leave.”

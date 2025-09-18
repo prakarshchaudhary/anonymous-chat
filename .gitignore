@@ -1,0 +1,10 @@
+# Dependency folder
+node_modules
+
+# Enviornment variables
+.env
+
+# Build output
+dist/ 
+build/
+out/
